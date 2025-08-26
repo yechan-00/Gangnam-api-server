@@ -1,0 +1,8 @@
+.yarn/
+.yarnrc.yml
+
+build/
+coverage/
+sql/
+
+emails/**/subject.ejs

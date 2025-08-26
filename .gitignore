@@ -1,0 +1,23 @@
+# yarn without zero-install
+/node_modules
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# directories
+build/
+coverage/
+logs/
+uploads/
+
+# files
+.DS_Store
+config/local.js
+config/local.cjs
+version.json
+dev_server_dump.sql
+swagger/openapi.yml
